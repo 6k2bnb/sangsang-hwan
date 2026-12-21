@@ -313,6 +313,7 @@
       <ul>
         <li>행사 시간에 맞춰 먼저 도착하도록 배송</li>
         <li>사진·영상으로 도착 확인까지 챙겨 드립니다</li>
+        <li>축하 화환은 행사 당일에 도착하도록 2~3일 전에 주문해 주셔야 합니다</li>
       </ul>
       <button class="btn" onclick="openForm('c3')">축하 화환 주문하기</button>
     </div>
@@ -333,6 +334,7 @@
       <ul>
         <li>입구가 좁은 매장·사무실에도 놓기 좋습니다</li>
         <li>개업·취임·승진 축하에 씁니다</li>
+        <li>축하 화환은 행사 당일에 도착하도록 2~3일 전에 주문해 주셔야 합니다</li>
       </ul>
       <button class="btn" onclick="openForm('co')">축하 오브제 주문하기</button>
     </div>
@@ -355,6 +357,7 @@
         <li>보내는 분 이름·소속·직함을 요청하신 그대로 잘 새겨 드립니다</li>
         <li>개업·승진·감사 인사에 씁니다</li>
         <li>화환과 함께 주문하면 한 번에 배송 (회사·단체 명의는 화환, 개인 명의는 바구니)</li>
+        <li>축하 화환은 행사 당일에 도착하도록 2~3일 전에 주문해 주셔야 합니다</li>
       </ul>
       <button class="btn" onclick="openForm('cb')">축하 바구니 주문하기</button>
     </div>
@@ -484,6 +487,7 @@ function openForm(id){
         </select>
       </label>
     </div>
+    ${isMourn ? '' : '<div class="hint">축하 화환은 행사 당일에 도착하도록 2~3일 전에 주문해 주셔야 합니다.</div>'}
     <label class="f">리본 문구 (보내는 분)
       <input id="f_ribbon" type="text" placeholder="예) 상상퓨처프랜드 이동수 총무 일동">
     </label>
@@ -533,7 +537,7 @@ ${placeLine}
 · 부고·초대 링크 : ${v('f_link') || '-'}
 · 주문자 : ${v('f_from') || '-'}
 · 요청 : ${v('f_memo') || '-'}
-※ 도서·산간·외곽 지역 등 배송 지역에 따라 추가 배송비가 발생할 수 있습니다. 주문 후 확인해 안내드립니다.`;
+※ 도서·산간·외곽 지역 등 배송 지역에 따라 추가 배송비가 발생할 수 있습니다. 주문 후 확인해 안내드립니다.${isMourn ? '' : '\n※ 축하 화환은 행사 당일에 도착하도록 2~3일 전에 주문해 주셔야 합니다.'}`;
 
   try{ localStorage.setItem('last-order', text); }catch(e){}
 
