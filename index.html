@@ -145,6 +145,20 @@
     text-align:center;
   }
 
+  /* delivery gallery */
+  .gallery{margin-top:38px;scroll-margin-top:14px}
+  .gal-grid{margin-top:20px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .gal{
+    margin:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+    box-shadow:0 1px 0 #EFE7DB, 0 10px 26px -22px rgba(47,74,60,.5);
+  }
+  .gal img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;background:#F1ECE3}
+  .gal figcaption{padding:9px 10px;font-size:13px;color:var(--ink-soft);text-align:center;line-height:1.45}
+  .gal figcaption b{color:var(--green);font-weight:700}
+  @media (min-width:640px){
+    .gal-grid{grid-template-columns:repeat(3,1fr)}
+  }
+
   footer.foot{
     margin-top:30px;padding:20px 0 10px;border-top:1px solid var(--line);
     font-size:12.5px;color:var(--ink-soft);line-height:1.85;text-align:center;
@@ -363,9 +377,36 @@
     </div>
   </article>
 
-  
-
-  
+  <section class="gallery" id="delivery">
+    <h2 class="sec-title">실제 배송 완료 현장 예시</h2>
+    <div class="sec-sub">주문하신 화환이 도착한 실제 현장입니다.<br>개인정보 보호를 위해 리본 상호·성명·호실 등은 가림 처리했습니다.</div>
+    <div class="gal-grid">
+      <figure class="gal">
+        <img src="delivery-c1.jpg" alt="축하 화환 배송 완료 - 웨딩홀 로비" loading="lazy">
+        <figcaption><b>축하</b> · 웨딩홀 로비</figcaption>
+      </figure>
+      <figure class="gal">
+        <img src="delivery-c2.jpg" alt="축하 화환 배송 완료 - 행사장 행렬" loading="lazy">
+        <figcaption><b>축하</b> · 행사장 행렬</figcaption>
+      </figure>
+      <figure class="gal">
+        <img src="delivery-c3.jpg" alt="축하 화환 배송 완료 - 매장 앞" loading="lazy">
+        <figcaption><b>축하</b> · 매장 앞</figcaption>
+      </figure>
+      <figure class="gal">
+        <img src="delivery-m1.jpg" alt="근조 화환 배송 완료 - 빈소 앞" loading="lazy">
+        <figcaption><b>근조</b> · 빈소 앞</figcaption>
+      </figure>
+      <figure class="gal">
+        <img src="delivery-m2.jpg" alt="근조 화환 배송 완료 - 장례식장 실내" loading="lazy">
+        <figcaption><b>근조</b> · 장례식장 실내</figcaption>
+      </figure>
+      <figure class="gal">
+        <img src="delivery-m3.jpg" alt="근조 화환 배송 완료 - 실내 복도" loading="lazy">
+        <figcaption><b>근조</b> · 실내 복도</figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section class="how">
     <h2>주문은 세 단계면 끝입니다</h2>
